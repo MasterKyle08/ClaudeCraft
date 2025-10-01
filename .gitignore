@@ -1,0 +1,39 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.sdf
+*.opensdf
+*.db
+*.opendb
+*.ipch
+
+# Build outputs
+bin/
+obj/
+x64/
+Debug/
+Release/
+*.exe
+*.dll
+*.lib
+*.pdb
+*.ilk
+*.obj
+*.idb
+*.exp
+*.pch
+*.log
+*.tlog
+
+# Intermediate files
+*.aps
+*.ncb
+*.sdf
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Texture file (too large for git, or keep if small)
+# atlas.jpg
